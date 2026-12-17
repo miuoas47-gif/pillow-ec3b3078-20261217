@@ -1,33 +1,37 @@
-# The Pillow's Alibi: One Funny Line
+# The Pillow's Alibi
 
 [![make.fun bounty](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 [![rank](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/miuoas47-gif/pillow-ec3b3078-20261217/rank.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/miuoas47-gif/pillow-ec3b3078-20261217/reward.svg)](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
-An entry for the [make.fun bounty "The Pillow's Alibi: One Funny Line"](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078): one funny line, in the pillow's own voice, explaining why you were late.
-
-The pillow pleads innocent. The alarm was buried, the drool was a confession, and somehow the softest witness in the room ended up charged with kidnapping.
+One funny line, told by the pillow itself, explaining why you were late.
+The pillow pleads innocent before the court: it let you go at 7:00, and
+you flipped it to the cold side and renewed "five more minutes" four times.
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` takes no arguments, exits 0, and deterministically writes one line (1–160 characters) to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` if that variable is set, otherwise in `/output`. The output directory is created if it does not exist.
+Set `MAKEFUN_OUTPUT_DIR` to write `entry.txt` somewhere else:
 
-To write somewhere else:
-
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/pillow-out python3 main.py
-cat /tmp/pillow-out/entry.txt
+```bash
+MAKEFUN_OUTPUT_DIR=./out python3 main.py
+cat ./out/entry.txt
 ```
+
+The output is deterministic: every run writes the same single line.
+
+## Bounty
+
+Entered for the make.fun bounty
+[u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078).
+
+New to make.fun? Join with referral code `6gvkzysc`:
+https://make.fun/?ref=6gvkzysc
 
 ## License
 
 MIT — see [LICENSE](LICENSE).
-
----
-
-Built for [make.fun](https://make.fun/?ref=6gvkzysc) — join with referral `ref=6gvkzysc`: https://make.fun/?ref=6gvkzysc
